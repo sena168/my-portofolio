@@ -66,11 +66,11 @@ export function FAQSection() {
                   <div className='flex-shrink-0'>
                     {openFAQ === faq.id ? (
                       <div className='w-12 h-12 rounded-full bg-[#B76080] flex items-center justify-center'>
-                        <Plus className='w-6 h-6 text-white' />
+                        <Minus className='w-6 h-6 text-white' />
                       </div>
                     ) : (
                       <div className='w-12 h-12 rounded-full border border-[#D5D7DA] bg-white flex items-center justify-center'>
-                        <Minus className='w-6 h-6 text-[#0A0D12]' />
+                        <Plus className='w-6 h-6 text-[#0A0D12]' />
                       </div>
                     )}
                   </div>

@@ -215,7 +215,7 @@ export const experienceData = {
       year: '2023 - Present',
       role: 'Frontend Developer',
       company: 'Airbnb',
-      logo: '/images/airbnb-logo.png',
+      logo: '/icons/airbnb-logo.svg',
       description:
         'Building responsive websites with modern frameworks, seamless integration, optimized performance, and clean code.',
     },
@@ -223,7 +223,7 @@ export const experienceData = {
       year: '2022 - Present',
       role: 'Frontend Developer',
       company: 'Airtasker',
-      logo: '/images/airtasker-logo.png',
+      logo: '/icons/airtasker-logo.svg',
       description:
         'Building responsive websites with modern frameworks, seamless integration, optimized performance, and clean code.',
     },
@@ -231,7 +231,7 @@ export const experienceData = {
       year: '2021 - Present',
       role: 'Frontend Developer',
       company: 'Slack',
-      logo: '/images/slack-logo.png',
+      logo: '/icons/slack-logo.svg',
       description:
         'Building responsive websites with modern frameworks, seamless integration, optimized performance, and clean code.',
     },
