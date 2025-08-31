@@ -624,7 +624,9 @@ body {
 @layer components {
   .custom-container {
     margin: 0 auto;
-    @apply max-w-302 pr-6 pl-6;
+    max-width: 1440px;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
   }
 }
 

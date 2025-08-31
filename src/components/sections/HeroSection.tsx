@@ -336,10 +336,11 @@ export function HeroSection() {
 
       {/* MOBILE VERSION */}
       <div
-        className='relative lg:hidden w-full flex flex-col gap-5'
+        className='relative lg:hidden w-full flex flex-col'
         style={{
           top: 100,
           left: 0,
+          height: 'calc(100% - 100px)',
         }}
       >
         {/* ------------ Introduction Block -------------- */}
@@ -455,72 +456,71 @@ export function HeroSection() {
           </span>
         </motion.div>
 
-        <div className='relative bottom-0 px-2'>
-          {/* ----------- Actor Image Center ------------- */}
-          <div className='relative z-20 pointer-events-none block' style={{ marginBottom: 0 }}>
-            <Image
-              src='/images/senaprasena.png'
-              alt='Portrait hero'
-              width={400}
-              height={600}
-              priority
-              className='select-none'
-              style={{ display: 'block' }}
-            />
-          </div>
+        {/* ----------- Actor Image Center ------------- */}
+        <div
+          className='absolute bottom-0 left-1/2 transform -translate-x-1/2 z-20 pointer-events-none'
+        >
+          <Image
+            src='/images/senaprasena.png'
+            alt='Portrait hero'
+            width={400}
+            height={600}
+            priority
+            className='select-none'
+          />
+        </div>
 
-          {/* ----------- BACKGROUND TEXT ---------------- */}
+        {/* ----------- BACKGROUND TEXT ---------------- */}
+        <div
+          className='absolute z-10 flex justify-center w-full'
+          style={{
+            left: 0,
+            bottom: 200,
+          }}
+        >
           <div
-            className='absolute z-10 flex justify-center w-full'
+            className='px-2'
             style={{
-              left: 0,
-              top: 90,
+              fontFamily: 'var(--font-anton)',
+              color: '#F3B64C',
+              letterSpacing: '0.2em',
+              textAlign: 'center',
             }}
           >
             <div
-              className='px-2'
-              style={{
-                fontFamily: 'var(--font-anton)',
-                color: '#F3B64C',
-                letterSpacing: '0.2em',
-                textAlign: 'center',
-              }}
+              style={{ fontSize: 100, lineHeight: '128px', fontWeight: 400 }}
             >
-              <div
-                style={{ fontSize: 100, lineHeight: '128px', fontWeight: 400 }}
-              >
-                FRONTEND
-              </div>
-              <div
-                style={{ fontSize: 90, lineHeight: '105px', fontWeight: 400 }}
-              >
-                DEVELOPER
-              </div>
+              FRONTEND
+            </div>
+            <div
+              style={{ fontSize: 90, lineHeight: '105px', fontWeight: 400 }}
+            >
+              DEVELOPER
             </div>
           </div>
+        </div>
+        <div
+          className='absolute pointer-events-none text-center w-full'
+          style={{
+            left: 0,
+            bottom: 200,
+            width: 202,
+            height: 142,
+            zIndex: 20,
+            transform: 'rotate(-13deg) translateY(-50%)',
+          }}
+        >
           <div
-            className='absolute pointer-events-none text-center w-full'
             style={{
-              left: 0,
-              top: 90,
-              width: 202,
-              height: 142,
-              zIndex: 20,
-              transform: 'rotate(-13deg) translateY(-50%)',
+              fontFamily: 'var(--font-bonheur)',
+              color: '#FFFFFF',
+              letterSpacing: '-0.02em',
+              fontSize: 75,
+              lineHeight: '142px',
+              fontWeight: 400,
             }}
           >
-            <div
-              style={{
-                fontFamily: 'var(--font-bonheur)',
-                color: '#FFFFFF',
-                letterSpacing: '-0.02em',
-                fontSize: 75,
-                lineHeight: '142px',
-                fontWeight: 400,
-              }}
-            >
-              Junior
-            </div>
+            Junior
           </div>
         </div>
 
