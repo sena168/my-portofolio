@@ -28,7 +28,7 @@ export function HeroSection() {
       <div className='pointer-events-none absolute inset-0 w-full h-[120vh] lg:h-[850px] bg-[rgba(165,56,96,0.94)] md:bg-[rgba(165,56,96,0.94)]' />
 
       {/* DESKTOP VERSION */}
-      <div className='relative m-auto hidden lg:block'>
+      <div className='relative m-auto hidden lg:block max-w-[1440px] mx-auto'>
         {/* ----------- Actor Image Center ------------- */}
         <div
           className='absolute z-20 pointer-events-none block'
@@ -336,7 +336,7 @@ export function HeroSection() {
 
       {/* MOBILE VERSION */}
       <div
-        className='relative lg:hidden w-full flex flex-col'
+        className='relative lg:hidden w-full flex flex-col max-w-[1440px] mx-auto'
         style={{
           top: 100,
           left: 0,

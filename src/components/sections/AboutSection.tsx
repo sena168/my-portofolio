@@ -14,7 +14,7 @@ export function AboutSection() {
 
   return (
     <section id='about' className='bg-white'>
-      <div className='w-full mx-auto'>
+      <div className='w-full max-w-[1440px] mx-auto'>
         {/* Main Quote - Figma spacing/typography */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -23,7 +23,7 @@ export function AboutSection() {
           viewport={{ once: true }}
           className='flex items-center justify-center min-h-[292px] px-6 py-16 md:px-[120px] md:py-[80px]'
         >
-          <blockquote className='mx-auto max-w-[892px] text-center text-[28px] leading-[36px] md:text-[36px] md:leading-[44px] tracking-[-0.02em] font-medium text-[#0A0D12]'>
+          <blockquote className='mx-auto max-w-[1440px] text-center text-[28px] leading-[36px] md:text-[36px] md:leading-[44px] tracking-[-0.02em] font-medium text-[#0A0D12]'>
             {aboutData.quote.split('clean, responsive code')[0]}
             <span className='bg-gradient-to-r from-[#F39CB5] to-[#E26190] bg-clip-text text-transparent'>
               clean, responsive code
